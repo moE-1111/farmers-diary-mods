@@ -1,6 +1,6 @@
 # Farmer's Diary Mods
 
-Two UE4SS mods for Farmer's Diary. / 两款《Farmer's Diary》UE4SS 模组。
+UE4SS mods for Farmer's Diary. / 《Farmer's Diary》UE4SS 模组。
 
 ## Fast Wash
 
@@ -13,6 +13,12 @@ Sets the base washing time at the wash and packing station to 0.2 seconds. / 将
 Refills water-source tanks and existing pitchers at oven and jam stations on the authoritative host. It does not create pitchers. / 在权威端自动补充水源储水箱及烤炉、果酱工作台已有水壶的水量，不会生成水壶。
 
 [Nexus Mods: Auto Water](https://www.nexusmods.com/farmersdiary/mods/80)
+
+## Order Tracker
+
+Summarizes accepted random orders, displays pickup-platform quantities, and highlights ready orders. Press F9 to toggle the list.
+
+[Order Tracker details](OrderTrackerProbe/README.md)
 
 ## Installation / 安装
 
